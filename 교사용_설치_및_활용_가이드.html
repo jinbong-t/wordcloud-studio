@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>실시간 피드백 톡! 교사용 설치 및 활용 가이드 | LJY Interactive</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 20px;
+      background: #f1f5f9;
+      color: #0f172a;
+      font-family: 'Noto Sans KR', sans-serif;
+      line-height: 1.65;
+    }
+    .doc {
+      max-width: 840px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 44px 48px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      border: 1px solid #e2e8f0;
+    }
+    .print-bar {
+      max-width: 840px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .print-btn {
+      background: #4f46e5;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 16px;
+      font-family: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #0284c7 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 28px 30px;
+      margin-bottom: 30px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .hero h1 { margin: 0 0 8px 0; font-size: 1.75rem; font-weight: 900; }
+    .hero p { margin: 0; color: #e0e7ff; font-size: 0.95rem; }
+
+    h2 {
+      font-size: 1.22rem;
+      font-weight: 900;
+      color: #1e293b;
+      border-left: 4px solid #4f46e5;
+      padding-left: 12px;
+      margin: 30px 0 14px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 14px 0;
+    }
+    .feature-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 15px;
+    }
+    .feature-box strong { display: block; margin-bottom: 6px; color: #4f46e5; font-size: 0.96rem; }
+    .feature-box p { margin: 0; font-size: 0.85rem; color: #475569; }
+
+    .step {
+      display: flex;
+      gap: 14px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 10px;
+    }
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: #4f46e5;
+      color: #fff;
+      font-weight: 900;
+      font-size: 0.88rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .callout {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      margin: 16px 0;
+    }
+    .faq-item {
+      border-bottom: 1px dashed #e2e8f0;
+      padding: 12px 0;
+    }
+    .faq-q { font-weight: 800; color: #0f172a; margin-bottom: 4px; }
+    .faq-a { font-size: 0.9rem; color: #475569; margin: 0; }
+    code {
+      background: #eef2ff;
+      color: #3730a3;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+    .doc-footer {
+      margin-top: 34px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: #64748b;
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .print-bar { display: none; }
+      .doc { box-shadow: none; border: none; padding: 12px; }
+    }
+    @media (max-width: 640px) {
+      .doc { padding: 24px 20px; }
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <button class="print-btn" onclick="window.print()">🖨️ PDF 저장 / 인쇄하기</button>
+  </div>
+
+  <article class="doc">
+    <div class="hero">
+      <div class="badge">OPEN EDUCATION EDITION v3.0 · LJY Interactive</div>
+      <h1>☁️ 실시간 피드백 톡! 교사용 활용 가이드</h1>
+      <p>별도 회원가입·서버 비용 없이, 교사 개인의 구글 스프레드시트와 연동하여 전국 어느 교실에서나 바로 사용하는 실시간 참여형 워드클라우드 스튜디오</p>
+    </div>
+
+    <h2>1. 프로그램 특징 및 3단 탭 구성</h2>
+    <div class="grid-3">
+      <div class="feature-box">
+        <strong>✏️ 학생 입력용 탭</strong>
+        <p>QR코드 스캔으로 즉시 접속! 교사 설정에 따라 실명(반·학번·이름) 또는 완전 익명 조사를 지원합니다.</p>
+      </div>
+      <div class="feature-box">
+        <strong>📊 결과 보여주기 탭</strong>
+        <p>14종 도형(+내 이미지 업로드), 6종 테마(다크 프로젝터 포함), 5종 한글 폰트, 전체화면 발표 및 고화질 PNG 저장!</p>
+      </div>
+      <div class="feature-box">
+        <strong>🔒 선생님 관리자 모드</strong>
+        <p>주제 변경, 입력 항목(학번·이름·반) ON/OFF, 구글 시트 연동, 응답 개별 삭제 및 엑셀(CSV) 내보내기를 지원합니다.</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <strong>🔒 개인정보 보호 설계:</strong> 본 웹앱은 외부 중앙 서버에 학생 데이터를 일절 저장하지 않습니다. 체험 모드에서는 브라우저 로컬에만 저장되며, 수업 연동 시에는 <strong>오직 선생님 개인의 구글 스프레드시트</strong>에만 안전하게 기록됩니다.
+    </div>
+
+    <h2>2. 즉시 체험하기 (설치 없이 1초 시작)</h2>
+    <p>웹앱 주소(GitHub Pages / Netlify)에 접속하거나, 동봉된 <code>index.html</code> 파일을 크롬·엣지 브라우저로 열면 <strong>체험 모드</strong>로 즉시 모든 기능(학생 입력, 14종 모양 워드클라우드, 전체화면, 관리자 설정)을 테스트해 볼 수 있습니다.</p>
+
+    <h2>3. 우리 반 전용 구글 스프레드시트 3분 연동 방법</h2>
+    <div class="step">
+      <div class="step-num">1</div>
+      <div>선생님 구글 드라이브에서 <strong>새 Google 스프레드시트</strong>를 생성하고, 상단 메뉴 <strong>[확장 프로그램 → Apps Script]</strong>를 클릭합니다.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div>편집기의 기본 코드를 모두 지우고, 동봉된 <code>google-apps-script/Code.gs</code> 파일 내용(또는 웹앱 관리자 모드의 <strong>[Code.gs 복사]</strong> 버튼)을 붙여넣은 뒤 <strong>저장(Ctrl+S)</strong>합니다.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div>오른쪽 위 <strong>[배포 → 새 배포]</strong>를 클릭하고 유형에서 <strong>[웹 앱]</strong>을 선택합니다.<br>
+      · 다음 사용자 권한으로 실행: <strong>나</strong><br>
+      · 액세스 권한이 있는 사용자: <strong>모든 사용자</strong><br>
+      설정을 마친 뒤 <strong>[배포]</strong>를 누르고 권한을 허용합니다.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div>생성된 웹 앱 URL(<code>https://script.google.com/macros/s/.../exec</code>)을 복사해 웹앱 상단 <strong>[🔒 선생님 관리자 모드]</strong>(초기 비밀번호: <code>1234</code>) → <strong>[내 구글 스프레드시트 실시간 연동]</strong> 칸에 붙여넣고 <strong>[⚡ 연결 테스트 및 저장]</strong>을 클릭합니다.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <div>자동 생성된 <strong>[📱 QR 크게 띄우기]</strong> 또는 <strong>[📋 링크 복사]</strong> 버튼으로 학생들에게 공유하면 끝! 학생들이 제출하는 키워드가 실시간으로 교사 시트에 쌓이고 워드클라우드에 자동 반영됩니다.</div>
+    </div>
+
+    <h2>4. 수업 활용 꿀팁 & 자주 묻는 질문(FAQ)</h2>
+    <div class="faq-item">
+      <div class="faq-q">Q1. 관리자 모드 초기 비밀번호는 무엇인가요?</div>
+      <p class="faq-a">초기 비밀번호는 <code>1234</code>입니다. 관리자 모드 우측 카드의 <strong>[🔐 관리자 비밀번호 변경]</strong>에서 언제든 원하는 비밀번호로 변경할 수 있습니다.</p>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Q2. 학번이나 이름 없이 익명으로 조사할 수 있나요?</div>
+      <p class="faq-a">네! 관리자 모드의 <strong>[⚙️ 학생 입력 항목 설정]</strong>에서 반·학번·이름 스위치를 개별적으로 끄거나, <code>🕶️ 완전 익명(키워드만)</code> 프리셋을 누르고 저장하면 학생 화면에서 즉시 숨겨집니다.</p>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Q3. 학생 수가 적은데도 하트·사과·새싹 모양이 잘 보이나요?</div>
+      <p class="faq-a">네! 결과 보여주기 탭의 <strong>[✨ 모양 또렷하게]</strong> 옵션이 켜져 있으면 학생 수가 5~10명뿐이어도 선택한 도형 윤곽이 포스터처럼 선명하게 채워집니다.</p>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Q4. 학교 로고나 원하는 그림 모양으로도 만들 수 있나요?</div>
+      <p class="faq-a">네! 모양 목록 맨 끝의 <strong>[📤 내 이미지]</strong> 버튼을 눌러 투명 PNG 또는 흰 배경 실루엣 이미지를 올리면 해당 이미지 모양 그대로 워드클라우드가 생성됩니다.</p>
+    </div>
+
+    <div class="doc-footer">
+      <div><strong>LJY Interactive</strong> · EdTech Creative Lab</div>
+      <div>© 2026 LJY Interactive. Open Education Edition v3.0</div>
+    </div>
+  </article>
+</body>
+</html>

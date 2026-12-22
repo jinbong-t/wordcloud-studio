@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="cloudGrad" x1="14" y1="18" x2="50" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bgGrad)"/>
+  <circle cx="51" cy="14" r="6" fill="#FFFFFF" fill-opacity="0.14"/>
+  <circle cx="14" cy="52" r="8" fill="#FFFFFF" fill-opacity="0.1"/>
+  <!-- 메인 구름 실루엣 -->
+  <path d="M21 44H44C48.97 44 53 40.06 53 35.2C53 30.86 49.78 27.25 45.54 26.54C44.32 20.54 38.94 16 32.5 16C26.58 16 21.56 19.84 19.86 25.15C15.41 25.73 12 29.46 12 34C12 39.52 16.03 44 21 44Z" fill="url(#cloudGrad)"/>
+  <!-- 워드클라우드 키워드 바 포인트 -->
+  <rect x="22" y="29" width="13" height="4" rx="2" fill="#4F46E5"/>
+  <rect x="37" y="29" width="7" height="4" rx="2" fill="#0EA5E9"/>
+  <rect x="19" y="35.5" width="8" height="3.5" rx="1.75" fill="#EC4899"/>
+  <rect x="29" y="35.5" width="16" height="3.5" rx="1.75" fill="#10B981"/>
+  <!-- 스파클 포인트 -->
+  <path d="M50 17L51.3 20.2L54.5 21.5L51.3 22.8L50 26L48.7 22.8L45.5 21.5L48.7 20.2L50 17Z" fill="#FDE047"/>
+</svg>
