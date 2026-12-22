@@ -258,6 +258,23 @@ function doPost(e) {
       return jsonOut_({ ok: true, message: "모든 데이터가 깔끔하게 초기화되었습니다!" });
     }
 
+    if (action === "bulkSubmit") {
+      var words = Array.isArray(body.words) ? body.words : [];
+      var targetTopic = String(body.topic || getTopic_()).trim();
+      var targetClass = String(body.classNum || "").trim();
+      var bulkSheet = getFeedbackSheet_();
+      var rowsToAdd = [];
+      var now = new Date();
+      for (var bi = 0; bi < words.length; bi++) {
+        var bw = String(words[bi] || "").trim();
+        if (bw) rowsToAdd.push([now, targetTopic, targetClass, "", "", bw]);
+      }
+      if (rowsToAdd.length > 0) {
+        bulkSheet.getRange(bulkSheet.getLastRow() + 1, 1, rowsToAdd.length, 6).setValues(rowsToAdd);
+      }
+      return jsonOut_({ ok: true, count: rowsToAdd.length, message: rowsToAdd.length + "개 키워드가 시트에 추가되었습니다!" });
+    }
+
     return jsonOut_({ ok: false, error: "알 수 없는 요청입니다: " + action });
   } catch (err) {
     return jsonOut_({ ok: false, error: err.message });
